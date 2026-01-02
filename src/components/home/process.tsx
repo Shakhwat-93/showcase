@@ -37,8 +37,10 @@ export default function Process() {
         const ctx = gsap.context(() => {
             // Draw the line down
             gsap.from(lineRef.current, {
-                height: 0,
+                scaleY: 0,
+                transformOrigin: "top",
                 ease: "none",
+                willChange: "transform",
                 scrollTrigger: {
                     trigger: sectionRef.current,
                     start: "top center",

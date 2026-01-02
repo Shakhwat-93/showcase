@@ -64,10 +64,10 @@ export default function Hero() {
     return (
         <section ref={containerRef} className="relative h-screen w-full flex items-center justify-center overflow-hidden bg-black selection:bg-white selection:text-black">
             {/* Background Atmosphere */}
-            <div className="absolute inset-0 z-0 hero-bg pointer-events-none">
+            <div className="absolute inset-0 z-0 hero-bg pointer-events-none will-change-transform">
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-zinc-800/50 via-black to-black" />
-                <div className="absolute top-0 left-0 right-0 h-[500px] bg-gradient-to-b from-blue-500/10 to-transparent opacity-30 blur-[100px]" />
-                <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-purple-500/10 rounded-full blur-[120px]" />
+                <div className="absolute top-0 left-0 right-0 h-[500px] bg-gradient-to-b from-white/5 to-transparent opacity-30 blur-[100px]" />
+                <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-zinc-500/10 rounded-full blur-[120px]" />
 
                 {/* Grid Overlay */}
                 <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:100px_100px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_70%)]" />
